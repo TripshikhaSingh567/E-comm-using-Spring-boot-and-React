@@ -1,4 +1,4 @@
-package com.tripshikha.Ecom_Proj;
+package com.tripshikha.ecom_proj;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
