@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/Ecom-Proj/src/test/java/com/tripshikha/Ecom_Proj/EcomProjApplicationTests.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/Ecom-Proj/src/test/java/com/tripshikha/Ecom_Proj/EcomProjApplicationTests.java" />
+              <option name="originalContent" value="package com.tripshikha.Ecom_Proj;&#10;&#10;import org.junit.jupiter.api.Test;&#10;import org.springframework.boot.test.context.SpringBootTest;&#10;&#10;@SpringBootTest&#10;class EcomProjApplicationTests {&#10;&#10;&#9;@Test&#10;&#9;void contextLoads() {&#10;&#9;}&#10;&#10;}&#10;" />
+              <option name="updatedContent" value="package com.tripshikha.ecomproj;&#10;&#10;import org.junit.jupiter.api.Test;&#10;import org.springframework.boot.test.context.SpringBootTest;&#10;&#10;@SpringBootTest&#10;class EcomProjApplicationTests {&#10;&#10;&#9;@Test&#10;&#9;void contextLoads() {&#10;&#9;}&#10;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

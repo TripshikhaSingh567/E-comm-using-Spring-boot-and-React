@@ -23,19 +23,19 @@ public class Product {
     @GeneratedValue(strategy = jakarta.persistence.GenerationType.IDENTITY)
     private Integer id;
     private String name;
-    private String desc;
+    private String description;
     private String brand;
     private BigDecimal price;
     private String category;
 
     @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd")
     private Date releaseDate;
-    private boolean available;
+    private Boolean productAvailable;;
     private Integer quantity;
 
     private String imageName;
     private String imageType;
     @Lob
-    private byte[] imageData;
+    private byte[] imageDate;
 
 }
